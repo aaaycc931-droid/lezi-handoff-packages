@@ -343,6 +343,28 @@
     "not_adopted": "full H02/H05 original confirmation review, shared rules or engine",
     "this_new_closeout_read": "UNKNOWN"
   },
+  "mutation_design": {
+    "entry": "worklines/hero-design/mutations/README.md",
+    "workspace": "worklines/hero-design/mutations/",
+    "shared_reference": "worklines/standard/rules/shared/03_CURRENT_MUTATIONS.md",
+    "return_to_main": "worklines/hero-design/RETURN_TO_MAIN.json",
+    "status": "NO_TASK_REGISTERED",
+    "tasks": {},
+    "main_write_authorization": {
+      "confirmed_on_local": "2026-12-03",
+      "source": "用户要求合并英雄与畸变设计、补齐畸变原型落盘和写入授权，并提交 main。",
+      "repository": "aaaycc931-droid/lezi-handoff-packages",
+      "branch": "main",
+      "scope": [
+        "worklines/hero-design/mutations/ 下的任务候选、推演和设计确认稿",
+        "CURRENT_STATE.json 的 mutation_design 状态增量",
+        "RETURN_TO_MAIN.json 中本线发给主线的畸变交接增量",
+        "READ_RECEIPTS.json 中由本线实际读取的畸变输入回执"
+      ],
+      "limits": "限已获授权的设计任务。定稿需具体用户确认或明确委托。共享正文、引擎代码、模式支线、主线采用回执及其他路线写入不在授权范围内。",
+      "concurrency": "核同一最新父提交及父树，expected_sha，force=false；保护并发成果，发布后读回。"
+    }
+  },
   "resume_check_20261113": {
     "date_local": "2026-11-13",
     "source_commit": "21c72b0541efd08ff436855aa2eb7e1ee9e13dba",

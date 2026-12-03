@@ -18,16 +18,24 @@ AUTH-1协调阶段的历史确认：**主线旧版说明已由用户采用且完
 | 普通象棋 | [standard.txt](project-instructions/standard.txt) | main |
 | 混乱象棋 | [chaos.txt](project-instructions/chaos.txt) | main |
 | 半混乱象棋 | [half_chaos.txt](project-instructions/half_chaos.txt) | main |
-| 英雄设计 | [hero-design.txt](project-instructions/hero-design.txt) | main |
+| 设计原型（英雄与畸变） | [hero-design.txt](project-instructions/hero-design.txt) | main |
 | 单英雄自主试点 | [hero-pilot.txt](project-instructions/hero-pilot.txt) | main |
 | UI视觉（英雄视觉与页面UI，可一至多个对话） | [ui-image.txt](project-instructions/ui-image.txt) | ui/restart-asof-20261104-1119 |
 | 世界观／英雄视觉文字 | [world-hero-text.txt](project-instructions/world-hero-text.txt) | ui/restart-asof-20261104-1119 |
 
 每个前端项目只采用对应的一份，不能把多份不同身份说明同时粘进去。只配置实际使用的入口，不要求一次建立八个新项目。说明里固定职责范围/分支/入口，动态任务、负责人和对话分工仍读原状态；阶段变化或一至多个对话之间切换通常无需改项目说明。单线项目也可有多个英雄/任务，不能把唯一线名误当成唯一可接续任务。
 
-三模式或多英雄共用一个项目，可用共用说明：[三模式](project-instructions/modes.txt)、[英雄研究](project-instructions/heroes.txt)、[世界观与视觉](project-instructions/visual.txt)。只做英雄视觉与软件页面UI时，采用上表已包含两类工作的ui-image.txt，不另叠贴不同身份说明。已有明确任务的对话可以说“继续”；新对话任务不明时只需“继续H02”或“继续页面UI”等短句。仅当当前任务/接续范围唯一明确且符合原接任条件时，新对话才能只说“继续”；固定为一个工作线不自动消除其中多个任务的歧义。独立项目可以按真实需要设置，不是解决任务变化的必选步骤，也不能用最近活跃聊天、文件更新时间或硬编码默认线猜身份。
+按项目职责选用共用说明：[三模式](project-instructions/modes.txt)、[设计原型与独立研究](project-instructions/heroes.txt)、[世界观与视觉](project-instructions/visual.txt)。只做英雄视觉与软件页面UI时，采用上表已包含两类工作的ui-image.txt，不另叠贴不同身份说明。已有明确任务的对话可以说“继续”；新对话任务不明时只需“继续H02”或“继续页面UI”等短句。仅当当前任务/接续范围唯一明确且符合原接任条件时，新对话才能只说“继续”；固定为一个工作线不自动消除其中多个任务的歧义。独立项目可以按真实需要设置，不是解决任务变化的必选步骤，也不能用最近活跃聊天、文件更新时间或硬编码默认线猜身份。
 
 主线版包含一条**仅经用户实际采用才生效的条件接任任命**：在该主线项目中新开对话并说“继续”，且旧主线已正常收束，或已有明确中断／停止依据、未收束但无同范围有效并发冲突时，可接任。完整判断与最小澄清沿WORKFLOW“对话中断后的恢复”。该文字须由用户实际采用且对新对话生效；仓库模板本身不授予角色。当前归属读取主线入口及active_session，不以本页历史的“上一主线已收束”判断现时状态；本次规程维护不释放或接管原浏览器工程认领。
+
+## 设计原型线｜2026-12-03
+
+[设计原型入口](../worklines/hero-design/START_HERE.md)负责英雄与畸变机制原型、边界推演和设计线规则定稿。英雄资料沿既有路径，畸变候选、推演和确认稿写入[畸变目录](../worklines/hero-design/mutations/README.md)，待接续事项与 main 写入范围见[本线状态](../worklines/hero-design/CURRENT_STATE.json)的 `mutation_design`。
+
+具体方案经用户或其明确委托的决策者确认后，形成设计确认稿，由设计线通过[固定回传](../worklines/hero-design/RETURN_TO_MAIN.json)交主线。共享正文、引擎及三模式来源可按需只读核对。主线承接正式整合和普通、混乱、半混乱的适配派发，设计线不直接改写这些文件或与模式支线交接。[现行共享畸变规则](../worklines/standard/rules/shared/03_CURRENT_MUTATIONS.md)继续作为现行玩法基线。
+
+H02/H05 沿原设计文件与证据状态接续。[司衡自主试点](../worklines/hero-pilot/START_HERE.md)、[山](../worklines/main/candidates/shan/PROJECT_INSTRUCTIONS.txt)、[风](../worklines/main/candidates/wind/PROJECT_INSTRUCTIONS.txt)及[评分研究](../worklines/main/scoring/PROJECT_INSTRUCTIONS.txt)继续沿原路径、原委托和原审批办理。
 
 ## 对话数量变化时怎样复用说明
 
@@ -65,7 +73,7 @@ AUTH-1协调阶段的历史确认：**主线旧版说明已由用户采用且完
 
 ## 完整说明与安装（保留AUTH-1条款）
 
-每个实际使用的ChatGPT项目只粘贴一份完整正文：从“目标项目”到“说明文本版本”及末句，不能只粘链接。目标是该项目的“项目说明／项目指令”栏；保留仍适用的专有要求。一个UI项目同时做英雄视觉和页面UI，选择ui-image.txt；包含世界观文字的更广职责可用visual.txt。英雄研究共用项目选heroes.txt；单独项目选择专属文本。当前工具不能替用户修改前端设置，仓库与前端状态分开。
+每个实际使用的ChatGPT项目只粘贴一份完整正文：从“目标项目”到“说明文本版本”及末句，不能只粘链接。目标是该项目的“项目说明／项目指令”栏；保留仍适用的专有要求。一个UI项目同时做英雄视觉和页面UI，选择ui-image.txt；包含世界观文字的更广职责可用visual.txt。只做英雄与畸变原型选 hero-design.txt；同一项目还涵盖既有独立研究时选 heroes.txt，按各任务原授权分别恢复。当前工具不能替用户修改前端设置，仓库与前端状态分开。
 
 另外三项既有独立任务也已提供完整说明，原路径保持：
 - [山](../worklines/main/candidates/shan/PROJECT_INSTRUCTIONS.txt)

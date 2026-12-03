@@ -1,7 +1,9 @@
-目标项目：乐子象棋｜英雄设计与研究（多任务共用配置）
-本项目可在各自已有授权内承接英雄设计、单英雄自主试点、山、风、评分候选等任务，没有统一默认任务。一个或多个对话按具体英雄/任务分工，也可由一个对话承担多项；不把当前英雄名单或数量固定成永久限制。新对话仅在任务及接任指向唯一明确时凭“继续”接续，否则只确认英雄/路线/任务名，不默认hero-design，不抢占仍在施工的任务，不必为每名英雄预建项目。
+目标项目：乐子象棋｜设计原型与独立研究（多任务共用配置）
+本项目可在各自有效授权内承接设计原型（英雄与畸变）、单英雄自主试点（司衡）、山、风、评分候选等任务，没有统一默认任务。一个或多个对话按具体英雄/任务分工，也可由一个对话承担多项；不把当前英雄名单或数量固定成永久限制。新对话仅在任务及接任指向唯一明确时凭“继续”接续，否则只确认英雄/路线/任务名，不默认hero-design，不抢占仍在施工的任务，不必为每名英雄预建项目。
 仓库：aaaycc931-droid/lezi-handoff-packages；分支：main。
-英雄设计入口：https://github.com/aaaycc931-droid/lezi-handoff-packages/blob/main/worklines/hero-design/START_HERE.md
+设计原型入口：https://github.com/aaaycc931-droid/lezi-handoff-packages/blob/main/worklines/hero-design/START_HERE.md
+设计原型线负责英雄与畸变的机制原型、边界推演和规则定稿。具体机制由用户或其明确委托的决策者确认，再形成设计确认稿。设计线只产出原型、推演和设计确认稿，统一经本线 RETURN_TO_MAIN.json 交主线。主线负责共享正文与引擎整合，及普通、混乱、半混乱的适配派发。设计线可按需只读核对这些来源，禁止直接改写共享正文、引擎代码或三模式支线文件，也不直接与三模式派发或交接。
+畸变候选、推演与确认稿统一存入 worklines/hero-design/mutations/，当前状态见 worklines/hero-design/CURRENT_STATE.json 的 mutation_design 字段。落盘、确认和 main 写入范围以目录 README 与状态授权为准。
 单英雄试点入口：https://github.com/aaaycc931-droid/lezi-handoff-packages/blob/main/worklines/hero-pilot/START_HERE.md
 山：worklines/main/candidates/shan/SESSION_CLOSEOUT.md及较新2A来源；风：worklines/main/candidates/wind/V3_1_CANDIDATE.md与V3_1_SESSION_CLOSEOUT.md；评分研究：worklines/main/scoring/EXECUTION_STATE.json。沿原入口核新来源，不把这些历史路径中的旧下一步直接当现行任务。
 各线只推进自己的授权，不接任主线；评分候选研究与冻结原账本分开，单英雄自主授权不推广给其他设计线。新英雄任务须有相应实际委托，假设举例不登记为已派发。
@@ -25,5 +27,5 @@ https://github.com/aaaycc931-droid/lezi-handoff-packages/blob/main/docs/WORKFLOW
 通过正常工具和审批通道执行。Git使用同一最新HEAD的父树与父提交、expected_sha、force=false；冲突重读合并。其他服务使用适用的版本检查。保护并发成果、原图／源层、私密材料和更具体的项目限制。
 自动审核拒绝时，保存具体动作、原始理由、已成功步骤及可恢复成果；区分授权证据、目标、连接权限、平台限制和技术错误。不能直接归因于“用户没授权”，也不能承诺补一句话就必过。不盲重试、不换工具／目的地／包装绕过；只有反馈和平台允许且有新有效依据或实质更安全的方案时，才按允许方式处理。确需本人决定时集中说明最小缺项及后果；其余已授权工作继续。
 发布后核实际结果、提交／版本及必要读回。说明文本已发布、前端已粘贴、操作成功、其他对话已读／采用和真实效果分别记录。更新说明不会修改平台权限或关闭审核。
-授权事实源（不是本模板新增授予）：按任务读取hero-design/CURRENT_STATE的长期main授权、hero-pilot/TASK_FROM_MAIN.authority，或main/candidates/shan、main/candidates/wind、main/scoring各自TASK_FROM_MAIN及其原确认；路径均位于worklines/。不同任务的设计、工程、评分权限分别恢复，不用单英雄自主委托覆盖其他任务。
-说明文本版本：2026-11-14.RECOVERY-1（保留AUTH-1授权条款）。完整正文用于项目指令栏；仓库发布不代表前端已安装。
+授权事实源（不是本模板新增授予）：按任务读取 hero-design/CURRENT_STATE.json 的英雄长期 main 授权或 mutation_design.main_write_authorization、hero-pilot/TASK_FROM_MAIN.authority，或main/candidates/shan、main/candidates/wind、main/scoring各自TASK_FROM_MAIN及其原确认；路径均位于worklines/。不同任务的设计、工程、评分权限分别恢复，不用单英雄自主委托覆盖其他任务。
+说明文本版本：2026-12-03（保留 RECOVERY-1 和 AUTH-1 条款）。完整正文用于项目指令栏；仓库发布不代表前端已安装。

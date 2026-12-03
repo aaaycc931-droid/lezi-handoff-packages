@@ -1,4 +1,12 @@
-## 2026-11-13 本对话已收束｜新对话从此恢复
+# 《乐子象棋》设计原型线｜英雄与畸变
+
+2026-12-03 起沿用 `hero-design` 路线和路径。负责机制原型、边界推演和规则定稿。先核 main 最新提交、适用协作正文与[本线状态](CURRENT_STATE.json)，再按对象接续。
+
+- **英雄原型**：H02/H05 沿下方原接续资料及现有 `formal/`、`research/` 路径。司衡、山、风和评分研究沿[各自原入口](../../docs/COORDINATION_SETUP.md)。
+- **畸变原型**：从[固定存放目录及工作约定](mutations/README.md)与 [CURRENT_STATE.json](CURRENT_STATE.json) 的 `mutation_design`接续。共享现行规则按需只读核对。
+- **定稿与移交**：按具体用户确认或明确委托记录设计确认稿，经[本线回传](RETURN_TO_MAIN.json)交主线。主线统筹共享规则、引擎与三模式适配。设计线的写入限本线范围，和三模式的派发及交接由主线负责。
+
+## 2026-11-13 英雄任务已收束｜H02/H05 接续
 
 先读[最新整段收束](SESSION_CLOSEOUT_AND_FILE_COVERAGE_20261113.md)，再核CURRENT_STATE、TASK_FROM_MAIN、RETURN_TO_MAIN、本人READ_RECEIPTS和较新主线回执。主线较新收束已有限读取本线回传字段，尚未全文复核/共享采用，见最新收束§4。长期main写入授权继承；H05正式稿现至§18，计时A与严格同因果吃子重置A已分别确认，不重问。
 
