@@ -1,3 +1,5 @@
+> **制作需求与验收**：按[从想法到可验收的一局](docs/GAME_PRODUCTION.md)区分局部修正、开放探索、规则评审与交付。下方阶段进度只供追溯；当前任务、归属和版本按各线入口、实际成果与有效授权核对。
+
 【主线接收状态】2026-11-13 已恢复主线接收。11-05 的暂停及其解除记录见[原公告](PROJECT_NOTICE_MAINLINE_INTAKE_PAUSE_20261105.md)。新对话的主线任命、接任和当前归属按[主线固定入口](worklines/main/START_HERE.txt)核对。各线回传的实际读取和采用由接收方记录。
 
 > 2026-10-24评分路线更新：已实际完成[候选方法](worklines/main/scoring/CANDIDATE_METHOD.md)、[诊断/迁移与验证说明](worklines/main/scoring/REVIEW_REPORT.md)及30项检查/13个条件问题。正式方法尚未替换，原账本和英雄机制保持，全局新分数未发布；本轮明确执行覆盖此前评分路线停止。[当前评分状态](worklines/main/scoring/EXECUTION_STATE.json)。下方主线工程和三线任务信息属于前阶段记录，当前各线结果读自身固定状态；本评分阶段仅核对并发回传路径/身份，未做内容采用。
